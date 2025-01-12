@@ -6,7 +6,7 @@ Welcome to the KeyBinding wiki!
 
 ![image](https://github.com/user-attachments/assets/3a2be194-72c9-49be-9a72-c12cd94f7cdd)
 
-2. Buy plugins " Key Bindings (keyboard & joystick) - ACT KIT ", and download it  
+2. Buy plugins " Key Binding (keyboard & joystick) - ACT KIT ", and download it  
 Place the plugin (Keybinding) in the project pulgins directory (You can create a new project or place it in your project)
 
 2. Open example map, and run MenuMap.umap
