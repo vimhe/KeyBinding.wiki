@@ -2,32 +2,24 @@ Welcome to the KeyBinding wiki!
 
 # How to  run example project .
 
-1. Buy plugins " Creature AI (StateTree)", and download it  
-Place the plugin (CreatureAI) in the project pulgins directory (You can create a new project or place it in your project)
+1. Enable User Setting in your game project
 
-2. Open example map, and run
+![image](https://github.com/user-attachments/assets/3a2be194-72c9-49be-9a72-c12cd94f7cdd)
 
-![image](https://github.com/user-attachments/assets/d0902655-8629-4e40-bc0b-3c53ea88e29e)
+2. Buy plugins " Key Bindings (keyboard & joystick) - ACT KIT ", and download it  
+Place the plugin (Keybinding) in the project pulgins directory (You can create a new project or place it in your project)
 
-# How to modify creature ai behavior
+2. Open example map, and run MenuMap.umap
 
-1.Open ST_Creature_Cowardly.
-
-![image](https://github.com/user-attachments/assets/fabbcf80-63d6-4c54-88b3-7194045f5041)
-
-2. modify StateTree
-
-![image](https://github.com/user-attachments/assets/4ff708f9-1d95-4611-8bd2-a5b6673065f4)
-
-3. add a custom task，custom condition, custom evalutor ，reference project files
-
-![image](https://github.com/user-attachments/assets/329d949e-447b-436d-b398-5140a97bec41)
+![image](https://github.com/user-attachments/assets/d99ee5ba-2026-4675-bee6-0e671ee33c0b)
 
 # Blueprint Description
 
-Assets: Character Skelemesh,Animation,Material
-Blueprints: PlayerCharacter, GameMode , StateTree,  PlayerController, Animation Blueprints
+Blueprints: PlayerCharacter, GameMode ,  PlayerController, UMG
+Config: Key Texture Map
+Input: Input Action
 Map: Test Map
+Textures: Joystick Texture, Key Texture
 
 # Videos:
-[youtube](https://youtu.be/mLqQq3xxilg)
+[youtube](https://youtu.be/5zxjuV5XHm8)
