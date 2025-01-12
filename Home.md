@@ -15,11 +15,11 @@ Place the plugin (Keybinding) in the project pulgins directory (You can create a
 
 # Blueprint Description
 
-Blueprints: PlayerCharacter, GameMode ,  PlayerController, UMG
-Config: Key Texture Map
-Input: Input Action
-Map: Test Map
-Textures: Joystick Texture, Key Texture
+* Blueprints: PlayerCharacter, GameMode ,  PlayerController, UMG
+* Config: Key Texture Map
+* Input: Input Action
+* Map: Test Map
+* Textures: Joystick Texture, Key Texture
 
 # Videos:
 [youtube](https://youtu.be/5zxjuV5XHm8)
